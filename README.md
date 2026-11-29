@@ -1,6 +1,6 @@
 # Doorman Pro Micro enclosure
 
-Version 0.1.0. See [CHANGELOG.md](CHANGELOG.md).
+Version 0.1.1. See [CHANGELOG.md](CHANGELOG.md).
 
 Snap-fit case for a Pro Micro nRF52840 [OpenHouse](https://github.com/YusufOzmen01/openhouse) Doorman dongle. It fits a bare nice!nano v2 or SuperMini clone: 33.0 × 17.8 × 1.62 mm, components on top, USB-C at one end, no headers or battery. Closed size is 69.7 × 27.7 × 7.32 mm.
 
@@ -19,9 +19,9 @@ STL orientation matches the 3MF: tray floor down, lid outer face down.
 
 ## Print
 
-PETG, 0.2 mm nozzle, 0.10 mm layers, 4 walls, 5 top and bottom layers, 20% gyroid, no supports.
+Printed in PLA. The snap works. PETG has not been tried.
 
-Print both coupons in the same PETG before the case. In the slicer preview, check the tab roots, the 45° ramps, and the overhang under the front board stop.
+Target settings are a 0.2 mm nozzle, 0.10 mm layers, 4 walls, 5 top and bottom layers, 20% gyroid, no supports. For a material other than PLA, print both coupons first. In the preview, check the tab roots, the 45° ramps, and the overhang under the front board stop.
 
 ## Assembly
 
@@ -33,7 +33,7 @@ To open, support the case at a latch. Twist a thin plastic spudger in the seam n
 
 ## Fit
 
-Pocket is 33.3 × 18.1 mm. Keys and hook ends have 0.10 mm clearance per side. Wire guides are 2.2 mm apart, for a wire about 1.0 mm in diameter. Print the coupons to check the snap in your PETG.
+Pocket is 33.3 × 18.1 mm. Keys and hook ends have 0.10 mm clearance per side. Wire guides are 2.2 mm apart, for a wire about 1.0 mm in diameter. The PLA snap holds. For another material, print the coupons first.
 
 ## License
 

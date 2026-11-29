@@ -5,7 +5,11 @@ Versions follow the geometry. Filenames stay the same, so a slicer project still
 - Patch: same shape. A re-export, a mesh fix, or a doc change.
 - Minor: the shape changes and still fits this board.
 - Major: old parts no longer fit this board, or no longer fit each other.
-- 1.0.0 waits until a PETG print confirms the snap. Until then this stays 0.x.
+- 1.0.0 waits until PETG is printed and the snap still works. PLA is already confirmed.
+
+## 0.1.1
+
+Same mesh as 0.1.0. Printed in PLA and the snap works. PETG has not been tried. STL headers now read 0.1.1. Triangle counts are unchanged.
 
 ## 0.1.0
 
