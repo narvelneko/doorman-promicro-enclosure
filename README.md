@@ -4,7 +4,7 @@ Version 0.1.1. See [CHANGELOG.md](CHANGELOG.md).
 
 Snap-fit case for a Pro Micro nRF52840 [OpenHouse](https://github.com/YusufOzmen01/openhouse) Doorman dongle. It fits a bare nice!nano v2 or SuperMini clone: 33.0 × 17.8 × 1.62 mm, components on top, USB-C at one end, no headers or battery. Closed size is 69.7 × 27.7 × 7.32 mm.
 
-Solder a 31.2 mm wire to the chip antenna and lay it in the rear channel. The [Doorman dongle notes](https://github.com/YusufOzmen01/openhouse/blob/main/docs/doorman.md) describe that wire.
+Solder a 31.2 mm wire to the chip antenna and lay it in the rear channel. The [Doorman dongle notes](https://github.com/YusufOzmen01/openhouse/blob/master/docs/doorman.md) describe that wire.
 
 ## Files
 
